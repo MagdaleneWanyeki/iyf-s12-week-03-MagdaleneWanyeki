@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Me | Magdalene Wanyeki</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Contact Me</h1>
+
+        <nav>
+            <a href="index.html">Home</a> |
+            <a href="about.html">About</a> |
+            <a href="projects.html">Projects</a> |
+            <a href="contact.html" aria-current="page">Contact</a>
+        </nav>
+    </header>
+
+    <hr>
+
+    <main>
+
+        <section>
+            <h2>Get In Touch</h2>
+
+            <p>
+                I would love to hear from you!
+                Fill in the form below to send me a message.
+            </p>
+
+            <form action="mailto:your-email@example.com"
+                  method="post" enctype="text/plain">
+
+                <fieldset>
+                    <legend>Personal Information</legend>
+
+                    <label for="fullname">Full Name:</label><br>
+                    <input type="text" id="fullname" name="fullname"
+                           placeholder="Enter your full name"
+                           required><br><br>
+
+                    <label for="email">Email Address:</label><br>
+                    <input type="email" id="email" name="email"
+                           placeholder="Enter your email"
+                           required><br><br>
+
+                    <label for="phone">Phone Number:</label><br>
+                    <input type="tel" id="phone" name="phone"
+                           placeholder="Enter your phone number"><br><br>
+                </fieldset>
+
+                <br>
+
+                <fieldset>
+                    <legend>Your Message</legend>
+
+                    <label for="subject">Subject:</label><br>
+
+                    <select id="subject" name="subject" required>
+                        <option value="">Choose a subject</option>
+                        <option value="General Inquiry">General Inquiry</option>
+                        <option value="Collaboration">Collaboration</option>
+                        <option value="Feedback">Feedback</option>
+                    </select><br><br>
+
+                    <label for="message">Message:</label><br>
+
+                    <textarea id="message" name="message"
+                              rows="6" cols="35"
+                              minlength="50"
+                              placeholder="Write your message here (minimum 50 characters)"
+                              required></textarea><br><br>
+
+                    <input type="checkbox" id="newsletter"
+                           name="newsletter" value="Yes">
+
+                    <label for="newsletter">
+                        Subscribe to my newsletter
+                    </label><br><br>
+
+                    <button type="submit">Send Message</button>
+
+                </fieldset>
+
+            </form>
+        </section>
+
+        <hr>
+
+        <section>
+            <h2>Connect With Me</h2>
+
+            <p>
+                Email:
+                <a href="mailto:magdalenewanyeki78@gmail.com">
+                    Send me an email
+                </a>
+            </p>
+
+            <p>
+                GitHub:
+                <a href="https://github.com/MagdaleneWanyeki"
+                   target="_blank" rel="noopener noreferrer">
+                    My GitHub Profile
+                </a>
+            </p>
+
+            <p>
+                LinkedIn:
+                <a href="https://www.linkedin.com/"
+                   target="_blank" rel="noopener noreferrer">
+                    LinkedIn
+                </a>
+            </p>
+        </section>
+
+        <hr>
+
+        <section>
+            <h2>Location and Timezone</h2>
+
+            <p><strong>Location:</strong> Your city, Kenya</p>
+            <p><strong>Timezone:</strong> East Africa Time (EAT), UTC+3</p>
+        </section>
+
+    </main>
+
+    <footer>
+        <hr>
+        <p>&copy; 2026 Magdalene Wanyeki</p>
+    </footer>
+
+</body>
+</html>
+
